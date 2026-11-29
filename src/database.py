@@ -10,7 +10,7 @@ from src.config import settings
 DATABASE_URL = settings.database_url
 
 
-engine = create_engine(DATABASE_URL)
+engine = create_engine(DATABASE_URL, echo=settings.sql_echo)
 
 # SessionLocal is a factory that generates new database sessions for each request
 SessionLocal = sessionmaker(

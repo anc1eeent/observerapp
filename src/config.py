@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     algorithm: str = "HS256"
     access_token_expire_minutes: int = Field(default=30, gt=0)
     environment: str = "development"
+    # Print every SQL query to the API log; useful for demos and debugging
+    sql_echo: bool = False
 
 
 def load_settings() -> Settings:

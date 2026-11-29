@@ -8,6 +8,7 @@ services:
       ENVIRONMENT: development
       SECRET_KEY: ${SECRET_KEY:?SECRET_KEY is required}
       DATABASE_URL: ${DATABASE_URL:?DATABASE_URL is required}
+      SQL_ECHO: ${SQL_ECHO:-false}
     depends_on:
       - db
   
