@@ -1,8 +1,25 @@
 # ObserverTasker
 
 [![CI](https://github.com/anc1eeent/observerapp/actions/workflows/ci.yml/badge.svg)](https://github.com/anc1eeent/observerapp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)
 
 ObserverTasker is a to-do application where you can organize your day, manage tasks and track focus time with a Pomodoro timer. It is also a learning project to practice backend development and DevOps.
+
+<p align="center">
+  <img src="docs/screenshots/tasks.png" alt="Task board with priorities, due dates and focus time" width="900">
+</p>
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/pomodoro.png" alt="Pomodoro timer with focus statistics"></td>
+    <td><img src="docs/screenshots/task-dialog.png" alt="Editing a task in a dialog"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Pomodoro timer and focus statistics</em></td>
+    <td align="center"><em>Editing a task</em></td>
+  </tr>
+</table>
 
 ## Features
 
