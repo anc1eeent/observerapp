@@ -4,6 +4,23 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `SQL_ECHO` environment variable: when enabled, every SQL query is printed
+  to the API log (off by default).
+- Dependabot opens weekly pull requests with updates for Python packages,
+  the Docker base image and GitHub Actions.
+
+### Changed
+- Dependencies updated: bcrypt 5.0.0, passlib 1.9.5, FastAPI 0.165 and
+  other minor and patch updates; GitHub Actions updated to their latest major versions.
+
+### Fixed
+- Passwords longer than 72 bytes (the bcrypt limit) caused a 500 error. They are now
+  rejected with 422 at registration and password change, and treated as wrong
+  credentials at login (#45).
+
 ## [1.0.0-rc.1] - 2026-11-26
 
 First release candidate: the application is ready for a demo.
@@ -64,6 +81,7 @@ First release candidate: the application is ready for a demo.
 - Tests run against PostgreSQL in CI on every pull request; the Docker image
   is built and pushed only after the tests pass.
 
+[Unreleased]: https://github.com/anc1eeent/observerapp/compare/v1.0.0-rc.1...HEAD
 [1.0.0-rc.1]: https://github.com/anc1eeent/observerapp/compare/v0.3.0...v1.0.0-rc.1
 [0.3.0]: https://github.com/anc1eeent/observerapp/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/anc1eeent/observerapp/compare/v0.1.0...v0.2.0
